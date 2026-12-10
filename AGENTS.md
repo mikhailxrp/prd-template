@@ -10,7 +10,7 @@
 
 ## Как запускать в Codex
 
-Скилл лежит в `.agents/skills/prd-init/SKILL.md`, Codex находит его сам.
+Скилл лежит в `.agents/skills/prd-init/` (`SKILL.md` + `landing.md` и `landing-method.md` для режима лендинга), Codex находит его сам.
 Запуск: напиши в чат `$prd-init` (или выбери скилл через `/skills`).
 
 Если человек просит «описать проект», «сделать PRD» или пишет `/prd-init`,
@@ -19,10 +19,7 @@
 
 ## Если меняешь саму команду
 
-Команда существует в двух копиях с одинаковым текстом:
-
-- `.claude/commands/prd-init.md` — Claude Code;
-- `.agents/skills/prd-init/SKILL.md` — Antigravity и Codex.
-
-Меняешь одну — внеси ту же правку во вторую. Отличаться они могут только
-строкой `name:` во frontmatter (она есть только в `SKILL.md`).
+Главная копия — папка `.agents/skills/prd-init/` (Antigravity и Codex).
+Папка `.claude/skills/prd-init/` (Claude Code) — её точная копия. Меняешь
+главную — скопируй папку целиком во вторую, файлы должны совпадать байт в
+байт.
